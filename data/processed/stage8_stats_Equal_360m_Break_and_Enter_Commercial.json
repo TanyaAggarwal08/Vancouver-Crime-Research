@@ -1,0 +1,12 @@
+{
+  "crime_type": "Break and Enter Commercial",
+  "total_input_crimes": 2788,
+  "direct_matches": 0,
+  "proximity_tiebreak": 0,
+  "fallback_spatial": 2788,
+  "unmatched": 0,
+  "direct_match_rate_pct": 0.0,
+  "total_matched": 2788,
+  "crimes_on_boundary": 1627,
+  "crimes_on_interior": 840
+}

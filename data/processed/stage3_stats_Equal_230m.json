@@ -1,0 +1,11 @@
+{
+  "eps1_metres": 230.0,
+  "weight_config": "Equal",
+  "n_nodes": 4308,
+  "n_edges": 8040,
+  "n_isolated_nodes": 72,
+  "mean_degree": 3.732590529247911,
+  "graph_connected": false,
+  "n_components": 85,
+  "health_status": "healthy"
+}

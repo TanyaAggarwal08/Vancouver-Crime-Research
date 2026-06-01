@@ -1,0 +1,4 @@
+*.csv
+property-tax-report.csvproperty-tax-report.csv
+data/property-tax-report.csv
+data/derived/parcels.csv

@@ -1,0 +1,9 @@
+numpy
+pandas
+geopandas
+shapely
+pyproj
+streamlit
+plotly
+gudhi>=3.7
+kaleido

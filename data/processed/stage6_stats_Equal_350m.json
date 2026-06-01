@@ -1,0 +1,10 @@
+{
+  "h1_filtration_direction": "superlevel",
+  "eps2": 0.10760684340996027,
+  "h1_min_persistence": 0.05,
+  "n_active_edges": 4326,
+  "n_loops_reported": 24,
+  "cyclomatic_number_active": 1161,
+  "max_persistence": 0.4234388848672368,
+  "mean_persistence": 0.16666497234317026
+}

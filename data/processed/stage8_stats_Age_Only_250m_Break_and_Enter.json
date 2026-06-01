@@ -1,0 +1,12 @@
+{
+  "crime_type": "Break and Enter",
+  "total_input_crimes": 4872,
+  "direct_matches": 0,
+  "proximity_tiebreak": 0,
+  "fallback_spatial": 4872,
+  "unmatched": 0,
+  "direct_match_rate_pct": 0.0,
+  "total_matched": 4872,
+  "crimes_on_boundary": 1771,
+  "crimes_on_interior": 2346
+}

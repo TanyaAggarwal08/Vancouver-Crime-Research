@@ -1,0 +1,3518 @@
+{
+  "level1": {
+    "Eb": 3591,
+    "Ei": 4823,
+    "Cb": 2421,
+    "Ci": 1696,
+    "rate_boundary": 0.6741854636591479,
+    "rate_interior": 0.3516483516483517,
+    "R": 1.9172149122807016,
+    "pct_boundary_segments": 42.678868552412645,
+    "pct_crimes_on_boundary": 58.804955064367256,
+    "lift_pp": 16.12608651195461
+  },
+  "level2": [
+    {
+      "cluster_id": 1093,
+      "cluster_persistence": 1.1835929547820447,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.20601075316108,
+      "centroid_lon": -123.12538240763871
+    },
+    {
+      "cluster_id": 380,
+      "cluster_persistence": 1.071768769313841,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21062123068077,
+      "centroid_lon": -123.08180863251836
+    },
+    {
+      "cluster_id": 1197,
+      "cluster_persistence": 1.071768769313841,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21001605960565,
+      "centroid_lon": -123.09191432350767
+    },
+    {
+      "cluster_id": 1048,
+      "cluster_persistence": 1.042472361846614,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26470442200861,
+      "centroid_lon": -123.03066196865366
+    },
+    {
+      "cluster_id": 2423,
+      "cluster_persistence": 1.0118402894988152,
+      "n_segments": 4,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21442695815949,
+      "centroid_lon": -123.03970037458349
+    },
+    {
+      "cluster_id": 2369,
+      "cluster_persistence": 0.9637095212325042,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.256846949240995,
+      "centroid_lon": -123.16413187831314
+    },
+    {
+      "cluster_id": 2176,
+      "cluster_persistence": 0.9588250879743504,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.267171592924996,
+      "centroid_lon": -123.0277182437144
+    },
+    {
+      "cluster_id": 1328,
+      "cluster_persistence": 0.9106763411336349,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.207825821781476,
+      "centroid_lon": -123.06170468465146
+    },
+    {
+      "cluster_id": 1198,
+      "cluster_persistence": 0.8480471530851936,
+      "n_segments": 4,
+      "n_boundary_segments": 1,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26722978171591,
+      "centroid_lon": -123.11930051075294
+    },
+    {
+      "cluster_id": 2164,
+      "cluster_persistence": 0.8476443063281219,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.257154865892424,
+      "centroid_lon": -123.07620339704009
+    },
+    {
+      "cluster_id": 1330,
+      "cluster_persistence": 0.8209998155196104,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24903650739534,
+      "centroid_lon": -123.18428758554458
+    },
+    {
+      "cluster_id": 2516,
+      "cluster_persistence": 0.8009330315651283,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21755566727813,
+      "centroid_lon": -123.12662423404197
+    },
+    {
+      "cluster_id": 2831,
+      "cluster_persistence": 0.7810485871282841,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 5,
+      "R_cluster": 0.25,
+      "centroid_lat": 49.20938742012384,
+      "centroid_lon": -123.14152237013475
+    },
+    {
+      "cluster_id": 1940,
+      "cluster_persistence": 0.7558098243687585,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23341036182852,
+      "centroid_lon": -123.14317417691198
+    },
+    {
+      "cluster_id": 2058,
+      "cluster_persistence": 0.6934480352098032,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 2,
+      "R_cluster": 0.16666666666666666,
+      "centroid_lat": 49.25269622188718,
+      "centroid_lon": -123.13681448203936
+    },
+    {
+      "cluster_id": 2399,
+      "cluster_persistence": 0.6921338759035784,
+      "n_segments": 8,
+      "n_boundary_segments": 7,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.248971166596,
+      "centroid_lon": -123.07461364565211
+    },
+    {
+      "cluster_id": 2271,
+      "cluster_persistence": 0.6526597757343724,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24751655325197,
+      "centroid_lon": -123.1595720331621
+    },
+    {
+      "cluster_id": 2585,
+      "cluster_persistence": 0.6518840208497859,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2438311773634,
+      "centroid_lon": -123.02621038427885
+    },
+    {
+      "cluster_id": 366,
+      "cluster_persistence": 0.6383602885711888,
+      "n_segments": 11,
+      "n_boundary_segments": 7,
+      "n_crimes": 5,
+      "R_cluster": 2.2857142857142856,
+      "centroid_lat": 49.27691075488941,
+      "centroid_lon": -123.080727269332
+    },
+    {
+      "cluster_id": 1765,
+      "cluster_persistence": 0.6274734766163613,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27407746981877,
+      "centroid_lon": -123.0265684852322
+    },
+    {
+      "cluster_id": 793,
+      "cluster_persistence": 0.6142543755761928,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26696609071888,
+      "centroid_lon": -123.07613026639564
+    },
+    {
+      "cluster_id": 2843,
+      "cluster_persistence": 0.5543772593232963,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 9,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28361730754656,
+      "centroid_lon": -123.0667912177346
+    },
+    {
+      "cluster_id": 1322,
+      "cluster_persistence": 0.5499719409228704,
+      "n_segments": 14,
+      "n_boundary_segments": 10,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27363409165536,
+      "centroid_lon": -123.07676340764202
+    },
+    {
+      "cluster_id": 1003,
+      "cluster_persistence": 0.5485996880752698,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26809348743872,
+      "centroid_lon": -123.17969119537206
+    },
+    {
+      "cluster_id": 2792,
+      "cluster_persistence": 0.5270274730967582,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27160916967792,
+      "centroid_lon": -123.1661021235855
+    },
+    {
+      "cluster_id": 867,
+      "cluster_persistence": 0.5001210018709134,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 5,
+      "R_cluster": 0.3333333333333333,
+      "centroid_lat": 49.24651399527786,
+      "centroid_lon": -123.11116991160593
+    },
+    {
+      "cluster_id": 2397,
+      "cluster_persistence": 0.4739955740081455,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.20771734013401,
+      "centroid_lon": -123.14017068802438
+    },
+    {
+      "cluster_id": 2841,
+      "cluster_persistence": 0.4719345491878384,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23918554333107,
+      "centroid_lon": -123.08896241993297
+    },
+    {
+      "cluster_id": 244,
+      "cluster_persistence": 0.4714045207910316,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27490582437878,
+      "centroid_lon": -123.07514306804005
+    },
+    {
+      "cluster_id": 2987,
+      "cluster_persistence": 0.4560537668832027,
+      "n_segments": 13,
+      "n_boundary_segments": 7,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26006279567188,
+      "centroid_lon": -123.0544619426183
+    },
+    {
+      "cluster_id": 911,
+      "cluster_persistence": 0.4556812198488673,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.263329758084254,
+      "centroid_lon": -123.15544044274007
+    },
+    {
+      "cluster_id": 2279,
+      "cluster_persistence": 0.4403769180599993,
+      "n_segments": 8,
+      "n_boundary_segments": 7,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.256575075187484,
+      "centroid_lon": -123.07993191966008
+    },
+    {
+      "cluster_id": 2167,
+      "cluster_persistence": 0.4246743127616446,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 3,
+      "R_cluster": 0.08333333333333333,
+      "centroid_lat": 49.239877686612076,
+      "centroid_lon": -123.11866407463864
+    },
+    {
+      "cluster_id": 2534,
+      "cluster_persistence": 0.4215627191577588,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27154137997311,
+      "centroid_lon": -123.18695684260325
+    },
+    {
+      "cluster_id": 1936,
+      "cluster_persistence": 0.4189892230860615,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21785310036093,
+      "centroid_lon": -123.10405424436703
+    },
+    {
+      "cluster_id": 3094,
+      "cluster_persistence": 0.4182863414868345,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 3,
+      "R_cluster": 0.5,
+      "centroid_lat": 49.26195970133392,
+      "centroid_lon": -123.06722258233015
+    },
+    {
+      "cluster_id": 2963,
+      "cluster_persistence": 0.4085505846855609,
+      "n_segments": 4,
+      "n_boundary_segments": 2,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27723895745328,
+      "centroid_lon": -123.07237932038666
+    },
+    {
+      "cluster_id": 2900,
+      "cluster_persistence": 0.3867172038476663,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24020426368573,
+      "centroid_lon": -123.03268106603666
+    },
+    {
+      "cluster_id": 695,
+      "cluster_persistence": 0.3837620014800446,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27155639178,
+      "centroid_lon": -123.09912202021852
+    },
+    {
+      "cluster_id": 2273,
+      "cluster_persistence": 0.38161318349750173,
+      "n_segments": 13,
+      "n_boundary_segments": 3,
+      "n_crimes": 4,
+      "R_cluster": 10.0,
+      "centroid_lat": 49.26181674576439,
+      "centroid_lon": -123.15499549951083
+    },
+    {
+      "cluster_id": 1289,
+      "cluster_persistence": 0.37836771347484405,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25492040508227,
+      "centroid_lon": -123.08169319770332
+    },
+    {
+      "cluster_id": 2957,
+      "cluster_persistence": 0.369018666588885,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.217397361398746,
+      "centroid_lon": -123.11738746424044
+    },
+    {
+      "cluster_id": 2670,
+      "cluster_persistence": 0.3597202783217619,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 7,
+      "R_cluster": 0.3333333333333333,
+      "centroid_lat": 49.26452735337098,
+      "centroid_lon": -123.16388604807837
+    },
+    {
+      "cluster_id": 2077,
+      "cluster_persistence": 0.3439575634664753,
+      "n_segments": 7,
+      "n_boundary_segments": 5,
+      "n_crimes": 6,
+      "R_cluster": 0.08,
+      "centroid_lat": 49.267805712476765,
+      "centroid_lon": -123.14202961067444
+    },
+    {
+      "cluster_id": 2410,
+      "cluster_persistence": 0.3359355529303242,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25666433717962,
+      "centroid_lon": -123.14611763406549
+    },
+    {
+      "cluster_id": 2730,
+      "cluster_persistence": 0.3245125322576993,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 4,
+      "R_cluster": 0.6,
+      "centroid_lat": 49.233314185459754,
+      "centroid_lon": -123.02653750159824
+    },
+    {
+      "cluster_id": 3015,
+      "cluster_persistence": 0.3139812612699378,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27893914448918,
+      "centroid_lon": -123.02522507738172
+    },
+    {
+      "cluster_id": 2634,
+      "cluster_persistence": 0.3082183184045735,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.271085064979516,
+      "centroid_lon": -123.07769056460025
+    },
+    {
+      "cluster_id": 2920,
+      "cluster_persistence": 0.3050381608431017,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 2,
+      "R_cluster": 0.16666666666666666,
+      "centroid_lat": 49.25065796046871,
+      "centroid_lon": -123.12863208453125
+    },
+    {
+      "cluster_id": 2483,
+      "cluster_persistence": 0.3041087376863943,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23373155385841,
+      "centroid_lon": -123.15960993299468
+    },
+    {
+      "cluster_id": 1225,
+      "cluster_persistence": 0.2980426749369794,
+      "n_segments": 6,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26682746224154,
+      "centroid_lon": -123.12901605155957
+    },
+    {
+      "cluster_id": 2928,
+      "cluster_persistence": 0.2924950388619472,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 6,
+      "R_cluster": 1.25,
+      "centroid_lat": 49.289646229770305,
+      "centroid_lon": -123.12710949884271
+    },
+    {
+      "cluster_id": 3060,
+      "cluster_persistence": 0.2773396396711381,
+      "n_segments": 17,
+      "n_boundary_segments": 13,
+      "n_crimes": 35,
+      "R_cluster": 1.0384615384615385,
+      "centroid_lat": 49.281499998724826,
+      "centroid_lon": -123.12906494974195
+    },
+    {
+      "cluster_id": 2679,
+      "cluster_persistence": 0.2759387181917271,
+      "n_segments": 9,
+      "n_boundary_segments": 8,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2641306847512,
+      "centroid_lon": -123.05726359666897
+    },
+    {
+      "cluster_id": 2879,
+      "cluster_persistence": 0.27084417405319533,
+      "n_segments": 11,
+      "n_boundary_segments": 8,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2257546425557,
+      "centroid_lon": -123.10358554369996
+    },
+    {
+      "cluster_id": 3055,
+      "cluster_persistence": 0.2689993878484022,
+      "n_segments": 8,
+      "n_boundary_segments": 6,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27794575084148,
+      "centroid_lon": -123.0785439752803
+    },
+    {
+      "cluster_id": 2352,
+      "cluster_persistence": 0.2598145987001235,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.219125405644,
+      "centroid_lon": -123.04885363019704
+    },
+    {
+      "cluster_id": 2325,
+      "cluster_persistence": 0.253216752583318,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 5,
+      "R_cluster": 0.25,
+      "centroid_lat": 49.28125321683376,
+      "centroid_lon": -123.07804385145742
+    },
+    {
+      "cluster_id": 539,
+      "cluster_persistence": 0.24692617755720705,
+      "n_segments": 13,
+      "n_boundary_segments": 10,
+      "n_crimes": 9,
+      "R_cluster": 2.4000000000000004,
+      "centroid_lat": 49.260807850945255,
+      "centroid_lon": -123.14228803901791
+    },
+    {
+      "cluster_id": 3071,
+      "cluster_persistence": 0.24692617755720697,
+      "n_segments": 15,
+      "n_boundary_segments": 2,
+      "n_crimes": 2,
+      "R_cluster": 6.5,
+      "centroid_lat": 49.22362535102733,
+      "centroid_lon": -123.17617877492151
+    },
+    {
+      "cluster_id": 2248,
+      "cluster_persistence": 0.2425006014584948,
+      "n_segments": 8,
+      "n_boundary_segments": 7,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.234857537328594,
+      "centroid_lon": -123.1092675270006
+    },
+    {
+      "cluster_id": -1,
+      "cluster_persistence": 0.23900005960260362,
+      "n_segments": 1912,
+      "n_boundary_segments": 1903,
+      "n_crimes": 1366,
+      "R_cluster": 1.610352075669995,
+      "centroid_lat": 49.25568013165531,
+      "centroid_lon": -123.1050665773122
+    },
+    {
+      "cluster_id": 2759,
+      "cluster_persistence": 0.238918290711215,
+      "n_segments": 9,
+      "n_boundary_segments": 7,
+      "n_crimes": 10,
+      "R_cluster": 2.5714285714285716,
+      "centroid_lat": 49.280607948579416,
+      "centroid_lon": -123.05307187006353
+    },
+    {
+      "cluster_id": 2926,
+      "cluster_persistence": 0.2250759082392527,
+      "n_segments": 25,
+      "n_boundary_segments": 11,
+      "n_crimes": 21,
+      "R_cluster": 1.6969696969696968,
+      "centroid_lat": 49.26615242375254,
+      "centroid_lon": -123.15314261644907
+    },
+    {
+      "cluster_id": 2115,
+      "cluster_persistence": 0.2234526318697162,
+      "n_segments": 18,
+      "n_boundary_segments": 7,
+      "n_crimes": 9,
+      "R_cluster": 0.19642857142857142,
+      "centroid_lat": 49.23573294950394,
+      "centroid_lon": -123.02936679418437
+    },
+    {
+      "cluster_id": 2488,
+      "cluster_persistence": 0.2194646529939492,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.275485646467054,
+      "centroid_lon": -123.02596834105361
+    },
+    {
+      "cluster_id": 2396,
+      "cluster_persistence": 0.21786372096813392,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23427486807151,
+      "centroid_lon": -123.03254381958493
+    },
+    {
+      "cluster_id": 3024,
+      "cluster_persistence": 0.2178637209681339,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.233173739117525,
+      "centroid_lon": -123.03249753845175
+    },
+    {
+      "cluster_id": 2998,
+      "cluster_persistence": 0.2177671350340504,
+      "n_segments": 8,
+      "n_boundary_segments": 5,
+      "n_crimes": 3,
+      "R_cluster": 0.30000000000000004,
+      "centroid_lat": 49.24535240910829,
+      "centroid_lon": -123.07145528980321
+    },
+    {
+      "cluster_id": 3088,
+      "cluster_persistence": 0.2097688082155175,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 8,
+      "R_cluster": 0.028571428571428574,
+      "centroid_lat": 49.24310796074391,
+      "centroid_lon": -123.06040786303895
+    },
+    {
+      "cluster_id": 1963,
+      "cluster_persistence": 0.20299017469006628,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28214920954027,
+      "centroid_lon": -123.08538573032385
+    },
+    {
+      "cluster_id": 2424,
+      "cluster_persistence": 0.20102155931907534,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.244887509538195,
+      "centroid_lon": -123.0952631213927
+    },
+    {
+      "cluster_id": 2190,
+      "cluster_persistence": 0.1969881868162291,
+      "n_segments": 8,
+      "n_boundary_segments": 7,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24444916499847,
+      "centroid_lon": -123.0473163274808
+    },
+    {
+      "cluster_id": 2350,
+      "cluster_persistence": 0.1961458643266353,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23152627214717,
+      "centroid_lon": -123.15995040106672
+    },
+    {
+      "cluster_id": 1677,
+      "cluster_persistence": 0.19437025956619017,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.251525486869184,
+      "centroid_lon": -123.15857270924785
+    },
+    {
+      "cluster_id": 2835,
+      "cluster_persistence": 0.1868385124551086,
+      "n_segments": 8,
+      "n_boundary_segments": 6,
+      "n_crimes": 6,
+      "R_cluster": 1.6666666666666667,
+      "centroid_lat": 49.26487061102073,
+      "centroid_lon": -123.12355887745795
+    },
+    {
+      "cluster_id": 1808,
+      "cluster_persistence": 0.1795826745870597,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.249604005417886,
+      "centroid_lon": -123.12244638493988
+    },
+    {
+      "cluster_id": 2811,
+      "cluster_persistence": 0.1786073720656824,
+      "n_segments": 8,
+      "n_boundary_segments": 5,
+      "n_crimes": 4,
+      "R_cluster": 1.8,
+      "centroid_lat": 49.21442839085592,
+      "centroid_lon": -123.11787348782046
+    },
+    {
+      "cluster_id": 2885,
+      "cluster_persistence": 0.1775385750773038,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 12,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28138190917264,
+      "centroid_lon": -123.08711091031546
+    },
+    {
+      "cluster_id": 2822,
+      "cluster_persistence": 0.1752097198487384,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23733042447027,
+      "centroid_lon": -123.15983528148527
+    },
+    {
+      "cluster_id": 2328,
+      "cluster_persistence": 0.1705664384034429,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 7,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28008196505545,
+      "centroid_lon": -123.13645369752678
+    },
+    {
+      "cluster_id": 2138,
+      "cluster_persistence": 0.1703338103795212,
+      "n_segments": 16,
+      "n_boundary_segments": 11,
+      "n_crimes": 16,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.263872762722215,
+      "centroid_lon": -123.12991373524518
+    },
+    {
+      "cluster_id": 2425,
+      "cluster_persistence": 0.1691916251315854,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 4,
+      "R_cluster": 1.5,
+      "centroid_lat": 49.29050480393073,
+      "centroid_lon": -123.14037511747166
+    },
+    {
+      "cluster_id": 3049,
+      "cluster_persistence": 0.1658333365156313,
+      "n_segments": 9,
+      "n_boundary_segments": 7,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24403435917165,
+      "centroid_lon": -123.03963298379605
+    },
+    {
+      "cluster_id": 2183,
+      "cluster_persistence": 0.165699085482635,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21167197044787,
+      "centroid_lon": -123.11596408945479
+    },
+    {
+      "cluster_id": 2528,
+      "cluster_persistence": 0.1642773330029353,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.27648351718566,
+      "centroid_lon": -123.0916704650565
+    },
+    {
+      "cluster_id": 2840,
+      "cluster_persistence": 0.1620418339454434,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25326046300718,
+      "centroid_lon": -123.08984879160785
+    },
+    {
+      "cluster_id": 1140,
+      "cluster_persistence": 0.158343569804167,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24840519043125,
+      "centroid_lon": -123.12139707825804
+    },
+    {
+      "cluster_id": 2172,
+      "cluster_persistence": 0.1578413818116255,
+      "n_segments": 8,
+      "n_boundary_segments": 7,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.243985461274754,
+      "centroid_lon": -123.05418977799403
+    },
+    {
+      "cluster_id": 2746,
+      "cluster_persistence": 0.1556451154466914,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 7,
+      "R_cluster": 2.0,
+      "centroid_lat": 49.270730426310514,
+      "centroid_lon": -123.1074085377874
+    },
+    {
+      "cluster_id": 2837,
+      "cluster_persistence": 0.1556268324930374,
+      "n_segments": 8,
+      "n_boundary_segments": 4,
+      "n_crimes": 8,
+      "R_cluster": 0.14285714285714285,
+      "centroid_lat": 49.280932116844525,
+      "centroid_lon": -123.02813257423927
+    },
+    {
+      "cluster_id": 3100,
+      "cluster_persistence": 0.1550355672792734,
+      "n_segments": 11,
+      "n_boundary_segments": 8,
+      "n_crimes": 19,
+      "R_cluster": 1.40625,
+      "centroid_lat": 49.28555321694581,
+      "centroid_lon": -123.12960807812192
+    },
+    {
+      "cluster_id": 3033,
+      "cluster_persistence": 0.15485827873943034,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24605090197303,
+      "centroid_lon": -123.10606204831358
+    },
+    {
+      "cluster_id": 2917,
+      "cluster_persistence": 0.1520097569702926,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 4,
+      "R_cluster": 0.6,
+      "centroid_lat": 49.231068679702446,
+      "centroid_lon": -123.02860934652843
+    },
+    {
+      "cluster_id": 2812,
+      "cluster_persistence": 0.15145448470937992,
+      "n_segments": 12,
+      "n_boundary_segments": 7,
+      "n_crimes": 13,
+      "R_cluster": 1.6071428571428572,
+      "centroid_lat": 49.264256075741606,
+      "centroid_lon": -123.08612133562916
+    },
+    {
+      "cluster_id": 2583,
+      "cluster_persistence": 0.1510388428862485,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 6,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.230361220808916,
+      "centroid_lon": -123.09391336443119
+    },
+    {
+      "cluster_id": 2476,
+      "cluster_persistence": 0.1490894770839471,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.248895759093465,
+      "centroid_lon": -123.10820277039454
+    },
+    {
+      "cluster_id": 3026,
+      "cluster_persistence": 0.1490894770839471,
+      "n_segments": 9,
+      "n_boundary_segments": 7,
+      "n_crimes": 13,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.248712936656,
+      "centroid_lon": -123.1118606405914
+    },
+    {
+      "cluster_id": 2638,
+      "cluster_persistence": 0.1467707926412556,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 6,
+      "R_cluster": 0.1,
+      "centroid_lat": 49.28110397246028,
+      "centroid_lon": -123.06056143236265
+    },
+    {
+      "cluster_id": 2101,
+      "cluster_persistence": 0.1458336135358499,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 8,
+      "R_cluster": 1.75,
+      "centroid_lat": 49.25993808675018,
+      "centroid_lon": -123.14517294945851
+    },
+    {
+      "cluster_id": 2407,
+      "cluster_persistence": 0.14559851191678647,
+      "n_segments": 11,
+      "n_boundary_segments": 6,
+      "n_crimes": 5,
+      "R_cluster": 0.5555555555555556,
+      "centroid_lat": 49.24447097124553,
+      "centroid_lon": -123.103782424137
+    },
+    {
+      "cluster_id": 3028,
+      "cluster_persistence": 0.14499555404983208,
+      "n_segments": 11,
+      "n_boundary_segments": 8,
+      "n_crimes": 13,
+      "R_cluster": 0.84375,
+      "centroid_lat": 49.26452093234162,
+      "centroid_lon": -123.14214748017794
+    },
+    {
+      "cluster_id": 2642,
+      "cluster_persistence": 0.14339340897226088,
+      "n_segments": 13,
+      "n_boundary_segments": 11,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.267046588504904,
+      "centroid_lon": -123.05576299760907
+    },
+    {
+      "cluster_id": 2492,
+      "cluster_persistence": 0.141334842312863,
+      "n_segments": 9,
+      "n_boundary_segments": 8,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23075653783812,
+      "centroid_lon": -123.05297830115725
+    },
+    {
+      "cluster_id": 3044,
+      "cluster_persistence": 0.1396725753838226,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 13,
+      "R_cluster": 1.1,
+      "centroid_lat": 49.249180984940004,
+      "centroid_lon": -123.11725002329824
+    },
+    {
+      "cluster_id": 2475,
+      "cluster_persistence": 0.1388141862419032,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24001312954326,
+      "centroid_lon": -123.04820308394365
+    },
+    {
+      "cluster_id": 3019,
+      "cluster_persistence": 0.1368954173652176,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.268012934022465,
+      "centroid_lon": -123.14520565927474
+    },
+    {
+      "cluster_id": 2361,
+      "cluster_persistence": 0.13603656915825943,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.240503064459354,
+      "centroid_lon": -123.10328239495675
+    },
+    {
+      "cluster_id": 2035,
+      "cluster_persistence": 0.1354896966996174,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23643205636469,
+      "centroid_lon": -123.10991612520141
+    },
+    {
+      "cluster_id": 2060,
+      "cluster_persistence": 0.1354896966996174,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23629171473524,
+      "centroid_lon": -123.10667934558415
+    },
+    {
+      "cluster_id": 2455,
+      "cluster_persistence": 0.1311999637153033,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26949810145069,
+      "centroid_lon": -123.05729009000554
+    },
+    {
+      "cluster_id": 2130,
+      "cluster_persistence": 0.1307530188187265,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27955281219748,
+      "centroid_lon": -123.07853119681658
+    },
+    {
+      "cluster_id": 2054,
+      "cluster_persistence": 0.1276132426188521,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2497425949682,
+      "centroid_lon": -123.08934282481546
+    },
+    {
+      "cluster_id": 2899,
+      "cluster_persistence": 0.1241932522667674,
+      "n_segments": 21,
+      "n_boundary_segments": 10,
+      "n_crimes": 45,
+      "R_cluster": 0.55,
+      "centroid_lat": 49.25997140776548,
+      "centroid_lon": -123.1382906552679
+    },
+    {
+      "cluster_id": 3022,
+      "cluster_persistence": 0.12264035423354248,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.260778724035866,
+      "centroid_lon": -123.09586397957266
+    },
+    {
+      "cluster_id": 3093,
+      "cluster_persistence": 0.12259971053539648,
+      "n_segments": 29,
+      "n_boundary_segments": 11,
+      "n_crimes": 13,
+      "R_cluster": 1.4025974025974024,
+      "centroid_lat": 49.213844974104966,
+      "centroid_lon": -123.12576051491881
+    },
+    {
+      "cluster_id": 3034,
+      "cluster_persistence": 0.11972178305803977,
+      "n_segments": 11,
+      "n_boundary_segments": 9,
+      "n_crimes": 7,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.283026555258374,
+      "centroid_lon": -123.058026713187
+    },
+    {
+      "cluster_id": 2975,
+      "cluster_persistence": 0.1178511301977578,
+      "n_segments": 16,
+      "n_boundary_segments": 10,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23900968977873,
+      "centroid_lon": -123.04573618662599
+    },
+    {
+      "cluster_id": 2400,
+      "cluster_persistence": 0.11773340737199152,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.225641685277495,
+      "centroid_lon": -123.1001634672374
+    },
+    {
+      "cluster_id": 2909,
+      "cluster_persistence": 0.1177334073719915,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.22412713710207,
+      "centroid_lon": -123.10197029786457
+    },
+    {
+      "cluster_id": 2685,
+      "cluster_persistence": 0.11595808644607758,
+      "n_segments": 9,
+      "n_boundary_segments": 8,
+      "n_crimes": 17,
+      "R_cluster": 0.3,
+      "centroid_lat": 49.28286492334383,
+      "centroid_lon": -123.10989786583949
+    },
+    {
+      "cluster_id": 3068,
+      "cluster_persistence": 0.1144187944271217,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24679225673669,
+      "centroid_lon": -123.12003308035024
+    },
+    {
+      "cluster_id": 2829,
+      "cluster_persistence": 0.1116491211905293,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27199319419812,
+      "centroid_lon": -123.15734893617051
+    },
+    {
+      "cluster_id": 2553,
+      "cluster_persistence": 0.1111351797649427,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27926159906347,
+      "centroid_lon": -123.03353398248284
+    },
+    {
+      "cluster_id": 1392,
+      "cluster_persistence": 0.109096666422511,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.2744886926063,
+      "centroid_lon": -123.11728651620244
+    },
+    {
+      "cluster_id": 2627,
+      "cluster_persistence": 0.10680284079899409,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25713940698012,
+      "centroid_lon": -123.13589377899545
+    },
+    {
+      "cluster_id": 2970,
+      "cluster_persistence": 0.1065955047116786,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.22905530640765,
+      "centroid_lon": -123.1109624673502
+    },
+    {
+      "cluster_id": 2778,
+      "cluster_persistence": 0.10659550471167858,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.230517670314285,
+      "centroid_lon": -123.10951451524606
+    },
+    {
+      "cluster_id": 2824,
+      "cluster_persistence": 0.10464357215568881,
+      "n_segments": 38,
+      "n_boundary_segments": 14,
+      "n_crimes": 11,
+      "R_cluster": 7.714285714285715,
+      "centroid_lat": 49.24734421393697,
+      "centroid_lon": -123.06040889721876
+    },
+    {
+      "cluster_id": 2562,
+      "cluster_persistence": 0.1020997783290322,
+      "n_segments": 8,
+      "n_boundary_segments": 4,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.282290923908185,
+      "centroid_lon": -123.06590679798182
+    },
+    {
+      "cluster_id": 2237,
+      "cluster_persistence": 0.0999169219107786,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.269544818665,
+      "centroid_lon": -123.0726712387331
+    },
+    {
+      "cluster_id": 2591,
+      "cluster_persistence": 0.0987704710228828,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23333692985578,
+      "centroid_lon": -123.130810637923
+    },
+    {
+      "cluster_id": 2732,
+      "cluster_persistence": 0.0954032958743755,
+      "n_segments": 3,
+      "n_boundary_segments": 0,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.271568519179986,
+      "centroid_lon": -123.146692366553
+    },
+    {
+      "cluster_id": 3012,
+      "cluster_persistence": 0.09540329587437547,
+      "n_segments": 28,
+      "n_boundary_segments": 7,
+      "n_crimes": 26,
+      "R_cluster": 1.3333333333333333,
+      "centroid_lat": 49.27302491747192,
+      "centroid_lon": -123.14966772742942
+    },
+    {
+      "cluster_id": 1957,
+      "cluster_persistence": 0.0915180937799439,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2356771734662,
+      "centroid_lon": -123.16463179273661
+    },
+    {
+      "cluster_id": 2985,
+      "cluster_persistence": 0.0895008091216664,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 7,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.282156314311315,
+      "centroid_lon": -123.0710232989732
+    },
+    {
+      "cluster_id": 2208,
+      "cluster_persistence": 0.0893832459723428,
+      "n_segments": 7,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27869935451111,
+      "centroid_lon": -123.02828438651511
+    },
+    {
+      "cluster_id": 2462,
+      "cluster_persistence": 0.0869978454978715,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 26,
+      "R_cluster": 4.166666666666667,
+      "centroid_lat": 49.28620596869284,
+      "centroid_lon": -123.12627214528314
+    },
+    {
+      "cluster_id": 3047,
+      "cluster_persistence": 0.0866568802846973,
+      "n_segments": 42,
+      "n_boundary_segments": 15,
+      "n_crimes": 11,
+      "R_cluster": 0.4,
+      "centroid_lat": 49.252579060111735,
+      "centroid_lon": -123.07475077449419
+    },
+    {
+      "cluster_id": 2978,
+      "cluster_persistence": 0.0859968940653835,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 8,
+      "R_cluster": 0.3333333333333333,
+      "centroid_lat": 49.28052797591894,
+      "centroid_lon": -123.04701826049444
+    },
+    {
+      "cluster_id": 3063,
+      "cluster_persistence": 0.08530177042885333,
+      "n_segments": 68,
+      "n_boundary_segments": 6,
+      "n_crimes": 23,
+      "R_cluster": 0.9841269841269842,
+      "centroid_lat": 49.20790063814867,
+      "centroid_lon": -123.1303589585041
+    },
+    {
+      "cluster_id": 2276,
+      "cluster_persistence": 0.0853017704288533,
+      "n_segments": 12,
+      "n_boundary_segments": 10,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.275348488440756,
+      "centroid_lon": -123.05565358400935
+    },
+    {
+      "cluster_id": 2550,
+      "cluster_persistence": 0.08506132050727631,
+      "n_segments": 7,
+      "n_boundary_segments": 5,
+      "n_crimes": 16,
+      "R_cluster": 2.8,
+      "centroid_lat": 49.27874885107706,
+      "centroid_lon": -123.13215738283843
+    },
+    {
+      "cluster_id": 2799,
+      "cluster_persistence": 0.082746410553738,
+      "n_segments": 4,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28115221778434,
+      "centroid_lon": -123.05798011554543
+    },
+    {
+      "cluster_id": 2126,
+      "cluster_persistence": 0.0821252576367405,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 7,
+      "R_cluster": 0.15,
+      "centroid_lat": 49.23312814796418,
+      "centroid_lon": -123.11252785077345
+    },
+    {
+      "cluster_id": 2919,
+      "cluster_persistence": 0.08107619958836841,
+      "n_segments": 43,
+      "n_boundary_segments": 13,
+      "n_crimes": 19,
+      "R_cluster": 0.2714932126696833,
+      "centroid_lat": 49.28583096985148,
+      "centroid_lon": -123.05919889801334
+    },
+    {
+      "cluster_id": 2092,
+      "cluster_persistence": 0.0809957854525399,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23448237428323,
+      "centroid_lon": -123.09830870782123
+    },
+    {
+      "cluster_id": 2848,
+      "cluster_persistence": 0.08099578545253988,
+      "n_segments": 20,
+      "n_boundary_segments": 10,
+      "n_crimes": 6,
+      "R_cluster": 2.0,
+      "centroid_lat": 49.235555307022004,
+      "centroid_lon": -123.1014062633034
+    },
+    {
+      "cluster_id": 1494,
+      "cluster_persistence": 0.0802671236405506,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 9,
+      "R_cluster": 1.6,
+      "centroid_lat": 49.215620043102376,
+      "centroid_lon": -123.11133711542993
+    },
+    {
+      "cluster_id": 2972,
+      "cluster_persistence": 0.0801329152002042,
+      "n_segments": 8,
+      "n_boundary_segments": 7,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2728956416261,
+      "centroid_lon": -123.0572100421069
+    },
+    {
+      "cluster_id": 2478,
+      "cluster_persistence": 0.0790923972180803,
+      "n_segments": 7,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21125530993728,
+      "centroid_lon": -123.14435643626719
+    },
+    {
+      "cluster_id": 826,
+      "cluster_persistence": 0.0785674201318386,
+      "n_segments": 4,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27684026092158,
+      "centroid_lon": -123.0757542772898
+    },
+    {
+      "cluster_id": 1294,
+      "cluster_persistence": 0.0785674201318386,
+      "n_segments": 9,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.259742988028044,
+      "centroid_lon": -123.05781521626471
+    },
+    {
+      "cluster_id": 2314,
+      "cluster_persistence": 0.0785674201318386,
+      "n_segments": 1,
+      "n_boundary_segments": 0,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26084708410816,
+      "centroid_lon": -123.0600849835308
+    },
+    {
+      "cluster_id": 2950,
+      "cluster_persistence": 0.0785674201318386,
+      "n_segments": 1,
+      "n_boundary_segments": 0,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27853283284987,
+      "centroid_lon": -123.07565714890085
+    },
+    {
+      "cluster_id": 2687,
+      "cluster_persistence": 0.0785425673913577,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 8,
+      "R_cluster": 1.1111111111111112,
+      "centroid_lat": 49.28108904873842,
+      "centroid_lon": -123.0742796701846
+    },
+    {
+      "cluster_id": 2813,
+      "cluster_persistence": 0.0785425673913577,
+      "n_segments": 1,
+      "n_boundary_segments": 0,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28266791070333,
+      "centroid_lon": -123.07676907824694
+    },
+    {
+      "cluster_id": 2635,
+      "cluster_persistence": 0.0764246723100612,
+      "n_segments": 10,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24327695371163,
+      "centroid_lon": -123.05668925012294
+    },
+    {
+      "cluster_id": 2757,
+      "cluster_persistence": 0.07618658921875261,
+      "n_segments": 29,
+      "n_boundary_segments": 9,
+      "n_crimes": 23,
+      "R_cluster": 0.21164021164021163,
+      "centroid_lat": 49.26457359875119,
+      "centroid_lon": -123.07495231314546
+    },
+    {
+      "cluster_id": 2820,
+      "cluster_persistence": 0.0761033918520374,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26878689019092,
+      "centroid_lon": -123.106803821727
+    },
+    {
+      "cluster_id": 2762,
+      "cluster_persistence": 0.07598162266529788,
+      "n_segments": 12,
+      "n_boundary_segments": 9,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.22836005181301,
+      "centroid_lon": -123.10198341308086
+    },
+    {
+      "cluster_id": 887,
+      "cluster_persistence": 0.0758581087406098,
+      "n_segments": 18,
+      "n_boundary_segments": 10,
+      "n_crimes": 12,
+      "R_cluster": 0.7999999999999999,
+      "centroid_lat": 49.26980327667869,
+      "centroid_lon": -123.15346736452157
+    },
+    {
+      "cluster_id": 2530,
+      "cluster_persistence": 0.0757069415730698,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 2,
+      "R_cluster": 0.2,
+      "centroid_lat": 49.24402786655016,
+      "centroid_lon": -123.07536260797993
+    },
+    {
+      "cluster_id": 2039,
+      "cluster_persistence": 0.0733165724167672,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.222920981493644,
+      "centroid_lon": -123.10452383134036
+    },
+    {
+      "cluster_id": 3102,
+      "cluster_persistence": 0.0731489773641256,
+      "n_segments": 3,
+      "n_boundary_segments": 3,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.264565471275944,
+      "centroid_lon": -123.14452512182125
+    },
+    {
+      "cluster_id": 2405,
+      "cluster_persistence": 0.0726503970897405,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 2,
+      "R_cluster": 2.0,
+      "centroid_lat": 49.25957017125662,
+      "centroid_lon": -123.07173498192769
+    },
+    {
+      "cluster_id": 2949,
+      "cluster_persistence": 0.0724171512702847,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23876281115069,
+      "centroid_lon": -123.09613713128995
+    },
+    {
+      "cluster_id": 2674,
+      "cluster_persistence": 0.07137540487418088,
+      "n_segments": 27,
+      "n_boundary_segments": 1,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.286872329376756,
+      "centroid_lon": -123.02619553005877
+    },
+    {
+      "cluster_id": 1438,
+      "cluster_persistence": 0.070810060775349,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26888081999428,
+      "centroid_lon": -123.0776512916892
+    },
+    {
+      "cluster_id": 1917,
+      "cluster_persistence": 0.0673435029701474,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25460274964366,
+      "centroid_lon": -123.15118345597325
+    },
+    {
+      "cluster_id": 2584,
+      "cluster_persistence": 0.0659761000331374,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 4,
+      "R_cluster": 0.75,
+      "centroid_lat": 49.236315830173524,
+      "centroid_lon": -123.1143803332177
+    },
+    {
+      "cluster_id": 2600,
+      "cluster_persistence": 0.0657953764650865,
+      "n_segments": 5,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.228676786954985,
+      "centroid_lon": -123.12452356466568
+    },
+    {
+      "cluster_id": 2540,
+      "cluster_persistence": 0.0657842949301074,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 33,
+      "R_cluster": 1.1199999999999999,
+      "centroid_lat": 49.28251494398518,
+      "centroid_lon": -123.10341024306803
+    },
+    {
+      "cluster_id": 2669,
+      "cluster_persistence": 0.0638119851116938,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25922046960297,
+      "centroid_lon": -123.06513029377948
+    },
+    {
+      "cluster_id": 2872,
+      "cluster_persistence": 0.0636656001052681,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.20461879711349,
+      "centroid_lon": -123.13699530551112
+    },
+    {
+      "cluster_id": 2607,
+      "cluster_persistence": 0.063505076317878,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23509393968526,
+      "centroid_lon": -123.13148158505452
+    },
+    {
+      "cluster_id": 2575,
+      "cluster_persistence": 0.0634969431244526,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 0.3333333333333333,
+      "centroid_lat": 49.264886592174975,
+      "centroid_lon": -123.17831837801718
+    },
+    {
+      "cluster_id": 3099,
+      "cluster_persistence": 0.06231223287516531,
+      "n_segments": 10,
+      "n_boundary_segments": 7,
+      "n_crimes": 4,
+      "R_cluster": 1.2857142857142858,
+      "centroid_lat": 49.26361935433244,
+      "centroid_lon": -123.20560954281277
+    },
+    {
+      "cluster_id": 3053,
+      "cluster_persistence": 0.0615334752629189,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.227752449359784,
+      "centroid_lon": -123.11179769142848
+    },
+    {
+      "cluster_id": 2867,
+      "cluster_persistence": 0.0596490782245711,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 5,
+      "R_cluster": 2.0,
+      "centroid_lat": 49.2675333001741,
+      "centroid_lon": -123.10032000015883
+    },
+    {
+      "cluster_id": 1994,
+      "cluster_persistence": 0.058908993492208205,
+      "n_segments": 9,
+      "n_boundary_segments": 3,
+      "n_crimes": 11,
+      "R_cluster": 0.4444444444444444,
+      "centroid_lat": 49.27976518280073,
+      "centroid_lon": -123.10560036129215
+    },
+    {
+      "cluster_id": 3002,
+      "cluster_persistence": 0.05873277394606901,
+      "n_segments": 14,
+      "n_boundary_segments": 9,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21775298772118,
+      "centroid_lon": -123.1401466445346
+    },
+    {
+      "cluster_id": 2991,
+      "cluster_persistence": 0.058732773946068996,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 0.25,
+      "centroid_lat": 49.216127494774014,
+      "centroid_lon": -123.13957363980393
+    },
+    {
+      "cluster_id": 2230,
+      "cluster_persistence": 0.0572402148447119,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.260341620538185,
+      "centroid_lon": -123.15303263387534
+    },
+    {
+      "cluster_id": 2661,
+      "cluster_persistence": 0.0570486414057044,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 0.25,
+      "centroid_lat": 49.237901348396186,
+      "centroid_lon": -123.11991764665954
+    },
+    {
+      "cluster_id": 2317,
+      "cluster_persistence": 0.0569563943531889,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28677789437305,
+      "centroid_lon": -123.13397284120803
+    },
+    {
+      "cluster_id": 3085,
+      "cluster_persistence": 0.05688645374578129,
+      "n_segments": 72,
+      "n_boundary_segments": 19,
+      "n_crimes": 44,
+      "R_cluster": 0.5277382645803699,
+      "centroid_lat": 49.25922364284581,
+      "centroid_lon": -123.12784986144872
+    },
+    {
+      "cluster_id": 1632,
+      "cluster_persistence": 0.055662747268992806,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21934870546005,
+      "centroid_lon": -123.10435103574275
+    },
+    {
+      "cluster_id": 1886,
+      "cluster_persistence": 0.0556627472689928,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.220887167690904,
+      "centroid_lon": -123.10448487407916
+    },
+    {
+      "cluster_id": 2853,
+      "cluster_persistence": 0.05479311216096029,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24291641490515,
+      "centroid_lon": -123.09934049444064
+    },
+    {
+      "cluster_id": 3056,
+      "cluster_persistence": 0.054054412814925,
+      "n_segments": 4,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23531389625141,
+      "centroid_lon": -123.12062275327682
+    },
+    {
+      "cluster_id": 1627,
+      "cluster_persistence": 0.0537961634660678,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27747671729852,
+      "centroid_lon": -123.05768982540683
+    },
+    {
+      "cluster_id": 2741,
+      "cluster_persistence": 0.052314034036587895,
+      "n_segments": 10,
+      "n_boundary_segments": 5,
+      "n_crimes": 25,
+      "R_cluster": 0.6666666666666666,
+      "centroid_lat": 49.268150062105164,
+      "centroid_lon": -123.15118624270049
+    },
+    {
+      "cluster_id": 2798,
+      "cluster_persistence": 0.0510539425542979,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.22752630199974,
+      "centroid_lon": -123.09980301186368
+    },
+    {
+      "cluster_id": 2339,
+      "cluster_persistence": 0.050075938106007,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21350257861763,
+      "centroid_lon": -123.1380276215479
+    },
+    {
+      "cluster_id": 2973,
+      "cluster_persistence": 0.0496640095031666,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 0.3333333333333333,
+      "centroid_lat": 49.26135319418214,
+      "centroid_lon": -123.10250532065272
+    },
+    {
+      "cluster_id": 2839,
+      "cluster_persistence": 0.049664009503166594,
+      "n_segments": 7,
+      "n_boundary_segments": 5,
+      "n_crimes": 4,
+      "R_cluster": 0.4,
+      "centroid_lat": 49.26109495255719,
+      "centroid_lon": -123.10068381937039
+    },
+    {
+      "cluster_id": 3023,
+      "cluster_persistence": 0.04794748902305561,
+      "n_segments": 65,
+      "n_boundary_segments": 20,
+      "n_crimes": 10,
+      "R_cluster": 0.5625,
+      "centroid_lat": 49.23692540684244,
+      "centroid_lon": -123.05591069666255
+    },
+    {
+      "cluster_id": 2526,
+      "cluster_persistence": 0.04753627653414,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 4,
+      "R_cluster": 0.5,
+      "centroid_lat": 49.28550924125574,
+      "centroid_lon": -123.13588293942611
+    },
+    {
+      "cluster_id": 2665,
+      "cluster_persistence": 0.0470106790371419,
+      "n_segments": 9,
+      "n_boundary_segments": 3,
+      "n_crimes": 11,
+      "R_cluster": 2.4,
+      "centroid_lat": 49.2844810033623,
+      "centroid_lon": -123.13142898665375
+    },
+    {
+      "cluster_id": 2631,
+      "cluster_persistence": 0.0464426408232473,
+      "n_segments": 10,
+      "n_boundary_segments": 6,
+      "n_crimes": 7,
+      "R_cluster": 1.6666666666666667,
+      "centroid_lat": 49.26723864580188,
+      "centroid_lon": -123.10686274509825
+    },
+    {
+      "cluster_id": 2765,
+      "cluster_persistence": 0.0460805983177939,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 15,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.28386274017339,
+      "centroid_lon": -123.13566892101926
+    },
+    {
+      "cluster_id": 2306,
+      "cluster_persistence": 0.0448956686467649,
+      "n_segments": 13,
+      "n_boundary_segments": 5,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21328186201063,
+      "centroid_lon": -123.11274694974222
+    },
+    {
+      "cluster_id": 2466,
+      "cluster_persistence": 0.044114182907554,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24956261229488,
+      "centroid_lon": -123.06027619408998
+    },
+    {
+      "cluster_id": 2997,
+      "cluster_persistence": 0.04407773136372669,
+      "n_segments": 34,
+      "n_boundary_segments": 9,
+      "n_crimes": 6,
+      "R_cluster": 0.5555555555555555,
+      "centroid_lat": 49.231037223762144,
+      "centroid_lon": -123.10584622359086
+    },
+    {
+      "cluster_id": 2800,
+      "cluster_persistence": 0.04361513543796671,
+      "n_segments": 28,
+      "n_boundary_segments": 13,
+      "n_crimes": 7,
+      "R_cluster": 0.8653846153846154,
+      "centroid_lat": 49.247061916556994,
+      "centroid_lon": -123.09743025677702
+    },
+    {
+      "cluster_id": 2943,
+      "cluster_persistence": 0.0436151354379667,
+      "n_segments": 13,
+      "n_boundary_segments": 7,
+      "n_crimes": 9,
+      "R_cluster": 0.42857142857142855,
+      "centroid_lat": 49.24696799926569,
+      "centroid_lon": -123.0898113206394
+    },
+    {
+      "cluster_id": 2745,
+      "cluster_persistence": 0.042323809748133996,
+      "n_segments": 11,
+      "n_boundary_segments": 10,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.215866497964164,
+      "centroid_lon": -123.06529704377876
+    },
+    {
+      "cluster_id": 1698,
+      "cluster_persistence": 0.041972723579912906,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24351500471519,
+      "centroid_lon": -123.09443145616875
+    },
+    {
+      "cluster_id": 3045,
+      "cluster_persistence": 0.04125935907758279,
+      "n_segments": 7,
+      "n_boundary_segments": 5,
+      "n_crimes": 10,
+      "R_cluster": 3.6,
+      "centroid_lat": 49.26970654117442,
+      "centroid_lon": -123.1037956973553
+    },
+    {
+      "cluster_id": 3058,
+      "cluster_persistence": 0.0410754193455999,
+      "n_segments": 19,
+      "n_boundary_segments": 7,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.22052439951733,
+      "centroid_lon": -123.10068850123172
+    },
+    {
+      "cluster_id": 3038,
+      "cluster_persistence": 0.040197792147578605,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25198067727814,
+      "centroid_lon": -123.11129040458056
+    },
+    {
+      "cluster_id": 2875,
+      "cluster_persistence": 0.0398925697130961,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2671764455125,
+      "centroid_lon": -123.14680677791982
+    },
+    {
+      "cluster_id": 2170,
+      "cluster_persistence": 0.0398288476291107,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 6,
+      "R_cluster": 0.25,
+      "centroid_lat": 49.282588332558625,
+      "centroid_lon": -123.092057681077
+    },
+    {
+      "cluster_id": 2952,
+      "cluster_persistence": 0.0370409634597283,
+      "n_segments": 9,
+      "n_boundary_segments": 5,
+      "n_crimes": 13,
+      "R_cluster": 2.6666666666666665,
+      "centroid_lat": 49.261053908861115,
+      "centroid_lon": -123.09759410193419
+    },
+    {
+      "cluster_id": 2794,
+      "cluster_persistence": 0.0368637951710301,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26972116772578,
+      "centroid_lon": -123.05505939559926
+    },
+    {
+      "cluster_id": 2832,
+      "cluster_persistence": 0.03607586941983289,
+      "n_segments": 13,
+      "n_boundary_segments": 9,
+      "n_crimes": 7,
+      "R_cluster": 1.1111111111111112,
+      "centroid_lat": 49.27461809339258,
+      "centroid_lon": -123.06776542137371
+    },
+    {
+      "cluster_id": 2202,
+      "cluster_persistence": 0.0354079232820742,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 6,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25532762038245,
+      "centroid_lon": -123.11242047349937
+    },
+    {
+      "cluster_id": 2548,
+      "cluster_persistence": 0.0344049345236409,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 4,
+      "R_cluster": 0.75,
+      "centroid_lat": 49.25418648977552,
+      "centroid_lon": -123.11243997083382
+    },
+    {
+      "cluster_id": 2205,
+      "cluster_persistence": 0.0331470089612288,
+      "n_segments": 11,
+      "n_boundary_segments": 8,
+      "n_crimes": 8,
+      "R_cluster": 0.125,
+      "centroid_lat": 49.26877645153581,
+      "centroid_lon": -123.04334995919704
+    },
+    {
+      "cluster_id": 2925,
+      "cluster_persistence": 0.0319917811075161,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 15,
+      "R_cluster": 0.55,
+      "centroid_lat": 49.26460891160995,
+      "centroid_lon": -123.11931230903474
+    },
+    {
+      "cluster_id": 2893,
+      "cluster_persistence": 0.030757878994269704,
+      "n_segments": 7,
+      "n_boundary_segments": 2,
+      "n_crimes": 7,
+      "R_cluster": 0.4166666666666667,
+      "centroid_lat": 49.258039789177076,
+      "centroid_lon": -123.0676686616638
+    },
+    {
+      "cluster_id": 2513,
+      "cluster_persistence": 0.030652732109753198,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 6,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.26758542685801,
+      "centroid_lon": -123.10322877760842
+    },
+    {
+      "cluster_id": 2974,
+      "cluster_persistence": 0.030468290452548296,
+      "n_segments": 6,
+      "n_boundary_segments": 3,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26383495453988,
+      "centroid_lon": -123.09246252401219
+    },
+    {
+      "cluster_id": 2789,
+      "cluster_persistence": 0.0304439511649867,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.263366243962864,
+      "centroid_lon": -123.11443395298892
+    },
+    {
+      "cluster_id": 3069,
+      "cluster_persistence": 0.030443951164986698,
+      "n_segments": 17,
+      "n_boundary_segments": 11,
+      "n_crimes": 19,
+      "R_cluster": 1.1818181818181819,
+      "centroid_lat": 49.26305496798179,
+      "centroid_lon": -123.11005539466444
+    },
+    {
+      "cluster_id": 3076,
+      "cluster_persistence": 0.030006974136442703,
+      "n_segments": 27,
+      "n_boundary_segments": 16,
+      "n_crimes": 22,
+      "R_cluster": 2.3375,
+      "centroid_lat": 49.2652493123018,
+      "centroid_lon": -123.11124039717926
+    },
+    {
+      "cluster_id": 3086,
+      "cluster_persistence": 0.030006974136442703,
+      "n_segments": 7,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 1.3333333333333333,
+      "centroid_lat": 49.267276258788634,
+      "centroid_lon": -123.11170388110713
+    },
+    {
+      "cluster_id": 2844,
+      "cluster_persistence": 0.0289458916275195,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2784645270213,
+      "centroid_lon": -123.07093914719553
+    },
+    {
+      "cluster_id": 2932,
+      "cluster_persistence": 0.0289458916275195,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 4,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.27867253677335,
+      "centroid_lon": -123.06874325973988
+    },
+    {
+      "cluster_id": 3031,
+      "cluster_persistence": 0.0284729363313658,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 3,
+      "R_cluster": 0.6666666666666666,
+      "centroid_lat": 49.283202041033874,
+      "centroid_lon": -123.0549723808011
+    },
+    {
+      "cluster_id": 3064,
+      "cluster_persistence": 0.027771706890532,
+      "n_segments": 11,
+      "n_boundary_segments": 8,
+      "n_crimes": 4,
+      "R_cluster": 0.125,
+      "centroid_lat": 49.25403372184118,
+      "centroid_lon": -123.10009147121191
+    },
+    {
+      "cluster_id": 3001,
+      "cluster_persistence": 0.027648984620677605,
+      "n_segments": 7,
+      "n_boundary_segments": 4,
+      "n_crimes": 11,
+      "R_cluster": 0.42857142857142855,
+      "centroid_lat": 49.27540071313824,
+      "centroid_lon": -123.13163693004556
+    },
+    {
+      "cluster_id": 2217,
+      "cluster_persistence": 0.027648984620677598,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 5,
+      "R_cluster": 2.0,
+      "centroid_lat": 49.27508583254758,
+      "centroid_lon": -123.1298026250815
+    },
+    {
+      "cluster_id": 2945,
+      "cluster_persistence": 0.0275445508675452,
+      "n_segments": 24,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 5.5,
+      "centroid_lat": 49.238899235704764,
+      "centroid_lon": -123.0409359690434
+    },
+    {
+      "cluster_id": 2253,
+      "cluster_persistence": 0.0273372097387125,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 0.3333333333333333,
+      "centroid_lat": 49.26093631687408,
+      "centroid_lon": -123.1044845284235
+    },
+    {
+      "cluster_id": 1845,
+      "cluster_persistence": 0.0272007011729505,
+      "n_segments": 8,
+      "n_boundary_segments": 7,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.219720680089786,
+      "centroid_lon": -123.06433727125335
+    },
+    {
+      "cluster_id": 2280,
+      "cluster_persistence": 0.0271989863262246,
+      "n_segments": 6,
+      "n_boundary_segments": 5,
+      "n_crimes": 13,
+      "R_cluster": 0.6666666666666666,
+      "centroid_lat": 49.27780397179182,
+      "centroid_lon": -123.12049210568148
+    },
+    {
+      "cluster_id": 3035,
+      "cluster_persistence": 0.026808477815255704,
+      "n_segments": 20,
+      "n_boundary_segments": 14,
+      "n_crimes": 8,
+      "R_cluster": 0.7142857142857143,
+      "centroid_lat": 49.26889057135456,
+      "centroid_lon": -123.16846291769093
+    },
+    {
+      "cluster_id": 2906,
+      "cluster_persistence": 0.026736067454436,
+      "n_segments": 5,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23032476189927,
+      "centroid_lon": -123.10107838581739
+    },
+    {
+      "cluster_id": 2890,
+      "cluster_persistence": 0.026591369513651802,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26733064957693,
+      "centroid_lon": -123.1017612850839
+    },
+    {
+      "cluster_id": 2244,
+      "cluster_persistence": 0.026503465574203997,
+      "n_segments": 7,
+      "n_boundary_segments": 3,
+      "n_crimes": 5,
+      "R_cluster": 0.3333333333333333,
+      "centroid_lat": 49.27029735083128,
+      "centroid_lon": -123.18723881951858
+    },
+    {
+      "cluster_id": 2374,
+      "cluster_persistence": 0.0262764846163844,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.224052886611275,
+      "centroid_lon": -123.0911387531627
+    },
+    {
+      "cluster_id": 2869,
+      "cluster_persistence": 0.0262165403092078,
+      "n_segments": 4,
+      "n_boundary_segments": 2,
+      "n_crimes": 20,
+      "R_cluster": 0.8181818181818182,
+      "centroid_lat": 49.27955973595696,
+      "centroid_lon": -123.09819406955826
+    },
+    {
+      "cluster_id": 3067,
+      "cluster_persistence": 0.025378662973163803,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25498993177299,
+      "centroid_lon": -123.09043170872596
+    },
+    {
+      "cluster_id": 2168,
+      "cluster_persistence": 0.02513849565232,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 4,
+      "R_cluster": 2.0,
+      "centroid_lat": 49.262956024863094,
+      "centroid_lon": -123.1289778059134
+    },
+    {
+      "cluster_id": 3016,
+      "cluster_persistence": 0.0250966734635448,
+      "n_segments": 7,
+      "n_boundary_segments": 5,
+      "n_crimes": 9,
+      "R_cluster": 3.2,
+      "centroid_lat": 49.28741241626357,
+      "centroid_lon": -123.12598357349098
+    },
+    {
+      "cluster_id": 3091,
+      "cluster_persistence": 0.0250966734635448,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 12,
+      "R_cluster": 0.35,
+      "centroid_lat": 49.28434688664205,
+      "centroid_lon": -123.12228793901902
+    },
+    {
+      "cluster_id": 3050,
+      "cluster_persistence": 0.0242760911124411,
+      "n_segments": 19,
+      "n_boundary_segments": 11,
+      "n_crimes": 6,
+      "R_cluster": 1.4545454545454546,
+      "centroid_lat": 49.25191707392069,
+      "centroid_lon": -123.08736909377191
+    },
+    {
+      "cluster_id": 3065,
+      "cluster_persistence": 0.0239959608284434,
+      "n_segments": 16,
+      "n_boundary_segments": 7,
+      "n_crimes": 4,
+      "R_cluster": 0.42857142857142855,
+      "centroid_lat": 49.2244382453964,
+      "centroid_lon": -123.12311719336026
+    },
+    {
+      "cluster_id": 2774,
+      "cluster_persistence": 0.023862912330669596,
+      "n_segments": 7,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 5.0,
+      "centroid_lat": 49.27448361976019,
+      "centroid_lon": -123.10141124988402
+    },
+    {
+      "cluster_id": 3070,
+      "cluster_persistence": 0.023839795632184906,
+      "n_segments": 13,
+      "n_boundary_segments": 5,
+      "n_crimes": 12,
+      "R_cluster": 1.1428571428571428,
+      "centroid_lat": 49.26490837226642,
+      "centroid_lon": -123.10018414596006
+    },
+    {
+      "cluster_id": 2650,
+      "cluster_persistence": 0.0230039667709023,
+      "n_segments": 7,
+      "n_boundary_segments": 5,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24511167854354,
+      "centroid_lon": -123.10138282962274
+    },
+    {
+      "cluster_id": 2465,
+      "cluster_persistence": 0.0224478343233825,
+      "n_segments": 1,
+      "n_boundary_segments": 0,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.284785137940915,
+      "centroid_lon": -123.055539586257
+    },
+    {
+      "cluster_id": 3042,
+      "cluster_persistence": 0.0224478343233825,
+      "n_segments": 65,
+      "n_boundary_segments": 9,
+      "n_crimes": 16,
+      "R_cluster": 0.8888888888888888,
+      "centroid_lat": 49.28781846712472,
+      "centroid_lon": -123.05017499083604
+    },
+    {
+      "cluster_id": 3089,
+      "cluster_persistence": 0.0218802224707604,
+      "n_segments": 16,
+      "n_boundary_segments": 6,
+      "n_crimes": 20,
+      "R_cluster": 0.7142857142857143,
+      "centroid_lat": 49.27768725515711,
+      "centroid_lon": -123.09029296676681
+    },
+    {
+      "cluster_id": 3021,
+      "cluster_persistence": 0.021034969304652,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.22513273672955,
+      "centroid_lon": -123.0633691857536
+    },
+    {
+      "cluster_id": 2408,
+      "cluster_persistence": 0.0209948343027088,
+      "n_segments": 4,
+      "n_boundary_segments": 2,
+      "n_crimes": 5,
+      "R_cluster": 0.25,
+      "centroid_lat": 49.256498300024816,
+      "centroid_lon": -123.09512990680506
+    },
+    {
+      "cluster_id": 2178,
+      "cluster_persistence": 0.0204268602821597,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23570114128001,
+      "centroid_lon": -123.11195572692448
+    },
+    {
+      "cluster_id": 2666,
+      "cluster_persistence": 0.0204268602821597,
+      "n_segments": 1,
+      "n_boundary_segments": 0,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.234470560060814,
+      "centroid_lon": -123.11199487561126
+    },
+    {
+      "cluster_id": 3077,
+      "cluster_persistence": 0.0204235187870624,
+      "n_segments": 9,
+      "n_boundary_segments": 4,
+      "n_crimes": 7,
+      "R_cluster": 0.9375,
+      "centroid_lat": 49.2653177368511,
+      "centroid_lon": -123.13114107149022
+    },
+    {
+      "cluster_id": 2782,
+      "cluster_persistence": 0.0203234006441118,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26469760979538,
+      "centroid_lon": -123.10577730707625
+    },
+    {
+      "cluster_id": 2348,
+      "cluster_persistence": 0.0202925777974752,
+      "n_segments": 8,
+      "n_boundary_segments": 6,
+      "n_crimes": 12,
+      "R_cluster": 1.6666666666666667,
+      "centroid_lat": 49.27868507572131,
+      "centroid_lon": -123.11417363654266
+    },
+    {
+      "cluster_id": 2804,
+      "cluster_persistence": 0.019641855032959697,
+      "n_segments": 28,
+      "n_boundary_segments": 9,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.250533187195494,
+      "centroid_lon": -123.0818162996767
+    },
+    {
+      "cluster_id": 3013,
+      "cluster_persistence": 0.019611905528122094,
+      "n_segments": 15,
+      "n_boundary_segments": 5,
+      "n_crimes": 16,
+      "R_cluster": 2.5714285714285716,
+      "centroid_lat": 49.287673729354964,
+      "centroid_lon": -123.13809602539436
+    },
+    {
+      "cluster_id": 3096,
+      "cluster_persistence": 0.0194029045436306,
+      "n_segments": 9,
+      "n_boundary_segments": 3,
+      "n_crimes": 33,
+      "R_cluster": 0.8695652173913043,
+      "centroid_lat": 49.28162529652419,
+      "centroid_lon": -123.09911443719778
+    },
+    {
+      "cluster_id": 2787,
+      "cluster_persistence": 0.0186337720359465,
+      "n_segments": 6,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26290500632464,
+      "centroid_lon": -123.09775553961094
+    },
+    {
+      "cluster_id": 2977,
+      "cluster_persistence": 0.0186337720359465,
+      "n_segments": 7,
+      "n_boundary_segments": 3,
+      "n_crimes": 10,
+      "R_cluster": 1.3333333333333335,
+      "centroid_lat": 49.263160822857174,
+      "centroid_lon": -123.10112686654449
+    },
+    {
+      "cluster_id": 2662,
+      "cluster_persistence": 0.0184228182473968,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26330479308187,
+      "centroid_lon": -123.1684063248795
+    },
+    {
+      "cluster_id": 2989,
+      "cluster_persistence": 0.0184228182473968,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.263478014551715,
+      "centroid_lon": -123.1725351639875
+    },
+    {
+      "cluster_id": 3029,
+      "cluster_persistence": 0.0184228182473968,
+      "n_segments": 297,
+      "n_boundary_segments": 10,
+      "n_crimes": 51,
+      "R_cluster": 3.8266666666666667,
+      "centroid_lat": 49.271177641972756,
+      "centroid_lon": -123.043819941268
+    },
+    {
+      "cluster_id": 2849,
+      "cluster_persistence": 0.0180411332640428,
+      "n_segments": 3,
+      "n_boundary_segments": 0,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.284077087816705,
+      "centroid_lon": -123.13761160909796
+    },
+    {
+      "cluster_id": 3004,
+      "cluster_persistence": 0.0180411332640428,
+      "n_segments": 17,
+      "n_boundary_segments": 3,
+      "n_crimes": 16,
+      "R_cluster": 3.6296296296296298,
+      "centroid_lat": 49.284033292784656,
+      "centroid_lon": -123.13993353835974
+    },
+    {
+      "cluster_id": 2281,
+      "cluster_persistence": 0.0176035123782621,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28319909310287,
+      "centroid_lon": -123.05259599019269
+    },
+    {
+      "cluster_id": 2286,
+      "cluster_persistence": 0.017504117108665,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23489712629637,
+      "centroid_lon": -123.15777499579406
+    },
+    {
+      "cluster_id": 2951,
+      "cluster_persistence": 0.0169024120993784,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.279454676725905,
+      "centroid_lon": -123.08662387271586
+    },
+    {
+      "cluster_id": 2180,
+      "cluster_persistence": 0.016706613420089,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.21271536694504,
+      "centroid_lon": -123.14195006896932
+    },
+    {
+      "cluster_id": 2771,
+      "cluster_persistence": 0.0166554600752747,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 20,
+      "R_cluster": 1.0,
+      "centroid_lat": 49.285522037671186,
+      "centroid_lon": -123.11361444079894
+    },
+    {
+      "cluster_id": 1546,
+      "cluster_persistence": 0.0159671515040158,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26387896210394,
+      "centroid_lon": -123.2136608522655
+    },
+    {
+      "cluster_id": 2708,
+      "cluster_persistence": 0.0158741800877966,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24007458723847,
+      "centroid_lon": -123.09832024622428
+    },
+    {
+      "cluster_id": 3061,
+      "cluster_persistence": 0.014431427326248998,
+      "n_segments": 12,
+      "n_boundary_segments": 9,
+      "n_crimes": 3,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.23046725189426,
+      "centroid_lon": -123.08965071047307
+    },
+    {
+      "cluster_id": 3074,
+      "cluster_persistence": 0.012484845762945602,
+      "n_segments": 6,
+      "n_boundary_segments": 3,
+      "n_crimes": 5,
+      "R_cluster": 0.6666666666666666,
+      "centroid_lat": 49.26180236210828,
+      "centroid_lon": -123.0842669790992
+    },
+    {
+      "cluster_id": 2376,
+      "cluster_persistence": 0.0124437431233399,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 18,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28335931977019,
+      "centroid_lon": -123.10724191846694
+    },
+    {
+      "cluster_id": 2981,
+      "cluster_persistence": 0.012087295404898201,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25259136367678,
+      "centroid_lon": -123.08085575576156
+    },
+    {
+      "cluster_id": 2889,
+      "cluster_persistence": 0.0120264227421533,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28319417335696,
+      "centroid_lon": -123.04865572234092
+    },
+    {
+      "cluster_id": 2303,
+      "cluster_persistence": 0.0116706006123555,
+      "n_segments": 5,
+      "n_boundary_segments": 4,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.252481035322184,
+      "centroid_lon": -123.15810558784122
+    },
+    {
+      "cluster_id": 3043,
+      "cluster_persistence": 0.0115437047456277,
+      "n_segments": 8,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.268759276133764,
+      "centroid_lon": -123.18351679756296
+    },
+    {
+      "cluster_id": 2986,
+      "cluster_persistence": 0.0109380605261032,
+      "n_segments": 4,
+      "n_boundary_segments": 2,
+      "n_crimes": 5,
+      "R_cluster": 4.0,
+      "centroid_lat": 49.265569360881116,
+      "centroid_lon": -123.1159233828372
+    },
+    {
+      "cluster_id": 2968,
+      "cluster_persistence": 0.0107403076109133,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27962730965298,
+      "centroid_lon": -123.10344841389949
+    },
+    {
+      "cluster_id": 3051,
+      "cluster_persistence": 0.0101760378657194,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27133010509017,
+      "centroid_lon": -123.1801105728485
+    },
+    {
+      "cluster_id": 3101,
+      "cluster_persistence": 0.0094978093260627,
+      "n_segments": 29,
+      "n_boundary_segments": 10,
+      "n_crimes": 15,
+      "R_cluster": 0.47500000000000003,
+      "centroid_lat": 49.271997359676554,
+      "centroid_lon": -123.07166271307459
+    },
+    {
+      "cluster_id": 2858,
+      "cluster_persistence": 0.0093650119631518,
+      "n_segments": 9,
+      "n_boundary_segments": 4,
+      "n_crimes": 3,
+      "R_cluster": 2.5,
+      "centroid_lat": 49.25966220821767,
+      "centroid_lon": -123.14708243437333
+    },
+    {
+      "cluster_id": 2309,
+      "cluster_persistence": 0.008933215084636,
+      "n_segments": 13,
+      "n_boundary_segments": 1,
+      "n_crimes": 6,
+      "R_cluster": 6.0,
+      "centroid_lat": 49.21792422362651,
+      "centroid_lon": -123.14585030524867
+    },
+    {
+      "cluster_id": 2913,
+      "cluster_persistence": 0.0084809905393893,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.28124300324929,
+      "centroid_lon": -123.08227794789951
+    },
+    {
+      "cluster_id": 2810,
+      "cluster_persistence": 0.0082966781001324,
+      "n_segments": 8,
+      "n_boundary_segments": 4,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.248442951791866,
+      "centroid_lon": -123.0859332186733
+    },
+    {
+      "cluster_id": 3078,
+      "cluster_persistence": 0.007999013063505298,
+      "n_segments": 122,
+      "n_boundary_segments": 28,
+      "n_crimes": 357,
+      "R_cluster": 0.9540082219938335,
+      "centroid_lat": 49.28164091690752,
+      "centroid_lon": -123.12043328527206
+    },
+    {
+      "cluster_id": 2948,
+      "cluster_persistence": 0.007890057070072,
+      "n_segments": 51,
+      "n_boundary_segments": 19,
+      "n_crimes": 30,
+      "R_cluster": 0.6124401913875598,
+      "centroid_lat": 49.257944884309246,
+      "centroid_lon": -123.10798899378494
+    },
+    {
+      "cluster_id": 3082,
+      "cluster_persistence": 0.007743812273287501,
+      "n_segments": 5,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26777316016063,
+      "centroid_lon": -123.15750584893146
+    },
+    {
+      "cluster_id": 2706,
+      "cluster_persistence": 0.0075262431540212,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25487892184746,
+      "centroid_lon": -123.11583264417175
+    },
+    {
+      "cluster_id": 2979,
+      "cluster_persistence": 0.0072977643205463,
+      "n_segments": 8,
+      "n_boundary_segments": 3,
+      "n_crimes": 16,
+      "R_cluster": 1.2962962962962963,
+      "centroid_lat": 49.26506024522419,
+      "centroid_lon": -123.13833324858219
+    },
+    {
+      "cluster_id": 2947,
+      "cluster_persistence": 0.0068600945562208,
+      "n_segments": 8,
+      "n_boundary_segments": 5,
+      "n_crimes": 9,
+      "R_cluster": 1.2,
+      "centroid_lat": 49.28961731333645,
+      "centroid_lon": -123.13309123950566
+    },
+    {
+      "cluster_id": 2897,
+      "cluster_persistence": 0.006417788243014999,
+      "n_segments": 7,
+      "n_boundary_segments": 3,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2907195340842,
+      "centroid_lon": -123.13269352936324
+    },
+    {
+      "cluster_id": 2498,
+      "cluster_persistence": 0.0062963938556909,
+      "n_segments": 3,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27991489597957,
+      "centroid_lon": -123.1119346564206
+    },
+    {
+      "cluster_id": 2980,
+      "cluster_persistence": 0.0060592055121447,
+      "n_segments": 8,
+      "n_boundary_segments": 1,
+      "n_crimes": 13,
+      "R_cluster": 2.1,
+      "centroid_lat": 49.26336718476897,
+      "centroid_lon": -123.11826758457971
+    },
+    {
+      "cluster_id": 2927,
+      "cluster_persistence": 0.0060573715365862995,
+      "n_segments": 24,
+      "n_boundary_segments": 7,
+      "n_crimes": 7,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24753489769275,
+      "centroid_lon": -123.0794170209523
+    },
+    {
+      "cluster_id": 2923,
+      "cluster_persistence": 0.006035457445961,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26389005313662,
+      "centroid_lon": -123.0983905638436
+    },
+    {
+      "cluster_id": 3081,
+      "cluster_persistence": 0.005819808898654701,
+      "n_segments": 168,
+      "n_boundary_segments": 12,
+      "n_crimes": 44,
+      "R_cluster": 0.9512195121951219,
+      "centroid_lat": 49.27188137068832,
+      "centroid_lon": -123.06240656216306
+    },
+    {
+      "cluster_id": 3041,
+      "cluster_persistence": 0.0058198088986547,
+      "n_segments": 10,
+      "n_boundary_segments": 2,
+      "n_crimes": 8,
+      "R_cluster": 0.5714285714285714,
+      "centroid_lat": 49.2672866697469,
+      "centroid_lon": -123.06942077576181
+    },
+    {
+      "cluster_id": 2914,
+      "cluster_persistence": 0.0054981245825558,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.229946037977825,
+      "centroid_lon": -123.11398392205905
+    },
+    {
+      "cluster_id": 3046,
+      "cluster_persistence": 0.005458107279894701,
+      "n_segments": 86,
+      "n_boundary_segments": 14,
+      "n_crimes": 22,
+      "R_cluster": 1.9285714285714286,
+      "centroid_lat": 49.253298878568394,
+      "centroid_lon": -123.14450250219714
+    },
+    {
+      "cluster_id": 2796,
+      "cluster_persistence": 0.0054581072798947,
+      "n_segments": 8,
+      "n_boundary_segments": 3,
+      "n_crimes": 2,
+      "R_cluster": 1.6666666666666665,
+      "centroid_lat": 49.25948067640989,
+      "centroid_lon": -123.15648291032718
+    },
+    {
+      "cluster_id": 482,
+      "cluster_persistence": 0.0054468931000485,
+      "n_segments": 4,
+      "n_boundary_segments": 3,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2285921238295,
+      "centroid_lon": -123.09628480555612
+    },
+    {
+      "cluster_id": 3075,
+      "cluster_persistence": 0.005303622814506201,
+      "n_segments": 995,
+      "n_boundary_segments": 58,
+      "n_crimes": 95,
+      "R_cluster": 2.5611858704793944,
+      "centroid_lat": 49.22645998808799,
+      "centroid_lon": -123.06794490346287
+    },
+    {
+      "cluster_id": 2982,
+      "cluster_persistence": 0.0053036228145062,
+      "n_segments": 10,
+      "n_boundary_segments": 0,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.22697949109071,
+      "centroid_lon": -123.09587494631839
+    },
+    {
+      "cluster_id": 2264,
+      "cluster_persistence": 0.0044895668646764,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.253712348309364,
+      "centroid_lon": -123.12527701173842
+    },
+    {
+      "cluster_id": 3097,
+      "cluster_persistence": 0.0044895668646764,
+      "n_segments": 6,
+      "n_boundary_segments": 4,
+      "n_crimes": 2,
+      "R_cluster": 0.5,
+      "centroid_lat": 49.25123425484215,
+      "centroid_lon": -123.09046565251818
+    },
+    {
+      "cluster_id": 3036,
+      "cluster_persistence": 0.004305064116813098,
+      "n_segments": 69,
+      "n_boundary_segments": 13,
+      "n_crimes": 13,
+      "R_cluster": 1.9145299145299144,
+      "centroid_lat": 49.2588979635756,
+      "centroid_lon": -123.08559274551962
+    },
+    {
+      "cluster_id": 2295,
+      "cluster_persistence": 0.0033988928824185,
+      "n_segments": 5,
+      "n_boundary_segments": 2,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24288775320817,
+      "centroid_lon": -123.06517184401075
+    },
+    {
+      "cluster_id": 1838,
+      "cluster_persistence": 0.0031351723915339,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 2,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.214656069734545,
+      "centroid_lon": -123.10812693136356
+    },
+    {
+      "cluster_id": 3040,
+      "cluster_persistence": 0.0029153031588808006,
+      "n_segments": 7,
+      "n_boundary_segments": 6,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2581410692468,
+      "centroid_lon": -123.18403070659039
+    },
+    {
+      "cluster_id": 3098,
+      "cluster_persistence": 0.0027224332395562006,
+      "n_segments": 1479,
+      "n_boundary_segments": 34,
+      "n_crimes": 395,
+      "R_cluster": 1.103896103896104,
+      "centroid_lat": 49.24357526218207,
+      "centroid_lon": -123.16723963752294
+    },
+    {
+      "cluster_id": 3072,
+      "cluster_persistence": 0.0025833815730186,
+      "n_segments": 2,
+      "n_boundary_segments": 1,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.26224291361527,
+      "centroid_lon": -123.0905588475307
+    },
+    {
+      "cluster_id": 2894,
+      "cluster_persistence": 0.0022683995595706007,
+      "n_segments": 22,
+      "n_boundary_segments": 8,
+      "n_crimes": 8,
+      "R_cluster": 0.25,
+      "centroid_lat": 49.252425321870554,
+      "centroid_lon": -123.09496936146728
+    },
+    {
+      "cluster_id": 2780,
+      "cluster_persistence": 0.0022683995595706,
+      "n_segments": 3,
+      "n_boundary_segments": 2,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.254714244865504,
+      "centroid_lon": -123.09596063481995
+    },
+    {
+      "cluster_id": 2480,
+      "cluster_persistence": 0.0018231743612900008,
+      "n_segments": 128,
+      "n_boundary_segments": 4,
+      "n_crimes": 46,
+      "R_cluster": 2.1627906976744184,
+      "centroid_lat": 49.267876957263624,
+      "centroid_lon": -123.17104013143756
+    },
+    {
+      "cluster_id": 2902,
+      "cluster_persistence": 0.0014796691808173,
+      "n_segments": 7,
+      "n_boundary_segments": 5,
+      "n_crimes": 1,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.24853186126528,
+      "centroid_lon": -123.10038447077783
+    },
+    {
+      "cluster_id": 2916,
+      "cluster_persistence": 0.0013290700528440999,
+      "n_segments": 18,
+      "n_boundary_segments": 6,
+      "n_crimes": 8,
+      "R_cluster": 0.2857142857142857,
+      "centroid_lat": 49.26074853450114,
+      "centroid_lon": -123.10914135473682
+    },
+    {
+      "cluster_id": 3007,
+      "cluster_persistence": 0.0008993482421948,
+      "n_segments": 4,
+      "n_boundary_segments": 1,
+      "n_crimes": 3,
+      "R_cluster": 1.5,
+      "centroid_lat": 49.25118202088778,
+      "centroid_lon": -123.11487611697208
+    },
+    {
+      "cluster_id": 3084,
+      "cluster_persistence": 0.0008993482421947999,
+      "n_segments": 70,
+      "n_boundary_segments": 14,
+      "n_crimes": 29,
+      "R_cluster": 1.0434782608695652,
+      "centroid_lat": 49.25286534745056,
+      "centroid_lon": -123.11444641603391
+    },
+    {
+      "cluster_id": 3095,
+      "cluster_persistence": 0.0006668678493981,
+      "n_segments": 8,
+      "n_boundary_segments": 5,
+      "n_crimes": 5,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.2476170487934,
+      "centroid_lon": -123.10259260196398
+    },
+    {
+      "cluster_id": 3059,
+      "cluster_persistence": 0.0002115161818252,
+      "n_segments": 25,
+      "n_boundary_segments": 6,
+      "n_crimes": 11,
+      "R_cluster": 0.31666666666666665,
+      "centroid_lat": 49.251486356407234,
+      "centroid_lon": -123.10121858230485
+    },
+    {
+      "cluster_id": 2988,
+      "cluster_persistence": 0.0001119656930159,
+      "n_segments": 260,
+      "n_boundary_segments": 6,
+      "n_crimes": 35,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.25010371319208,
+      "centroid_lon": -123.03982392781084
+    },
+    {
+      "cluster_id": 1301,
+      "cluster_persistence": 0.0,
+      "n_segments": 12,
+      "n_boundary_segments": 0,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.220860780218366,
+      "centroid_lon": -123.0254123874238
+    },
+    {
+      "cluster_id": 1323,
+      "cluster_persistence": 0.0,
+      "n_segments": 2,
+      "n_boundary_segments": 0,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.204735638258356,
+      "centroid_lon": -123.03382357611565
+    },
+    {
+      "cluster_id": 1558,
+      "cluster_persistence": 0.0,
+      "n_segments": 3,
+      "n_boundary_segments": 0,
+      "n_crimes": 0,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.27114701315375,
+      "centroid_lon": -123.21785242036549
+    },
+    {
+      "cluster_id": 2028,
+      "cluster_persistence": 0.0,
+      "n_segments": 8,
+      "n_boundary_segments": 0,
+      "n_crimes": 4,
+      "R_cluster": 0.0,
+      "centroid_lat": 49.206284532371726,
+      "centroid_lon": -123.0312707938329
+    }
+  ],
+  "level3": [
+    {
+      "loop_id": 0,
+      "loop_persistence": 0.3782527531888019,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 7,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.23216031446072,
+      "centroid_lon": -123.03351118695564,
+      "note": ""
+    },
+    {
+      "loop_id": 1,
+      "loop_persistence": 0.3483754196268605,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 4,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.25157290850329,
+      "centroid_lon": -123.0672175545463,
+      "note": ""
+    },
+    {
+      "loop_id": 2,
+      "loop_persistence": 0.3009631569102659,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 7,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.26515856842171,
+      "centroid_lon": -123.09503564919204,
+      "note": ""
+    },
+    {
+      "loop_id": 3,
+      "loop_persistence": 0.2741715153682545,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 4,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.25739978274891,
+      "centroid_lon": -123.16710234108297,
+      "note": ""
+    },
+    {
+      "loop_id": 4,
+      "loop_persistence": 0.2648730626050366,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 8,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.23935780233717,
+      "centroid_lon": -123.10230061964604,
+      "note": ""
+    },
+    {
+      "loop_id": 5,
+      "loop_persistence": 0.2290715022029378,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 12,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.23444086823598,
+      "centroid_lon": -123.11478971458642,
+      "note": ""
+    },
+    {
+      "loop_id": 6,
+      "loop_persistence": 0.2232026122600042,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 4,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.261158132482336,
+      "centroid_lon": -123.05631295745252,
+      "note": ""
+    },
+    {
+      "loop_id": 7,
+      "loop_persistence": 0.2220032321261095,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 2,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.25682978935325,
+      "centroid_lon": -123.0780138074981,
+      "note": ""
+    },
+    {
+      "loop_id": 8,
+      "loop_persistence": 0.2025663031428556,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 3,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.22787676501075,
+      "centroid_lon": -123.11517947309332,
+      "note": ""
+    },
+    {
+      "loop_id": 9,
+      "loop_persistence": 0.1551987373415064,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 3,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.2334679761155,
+      "centroid_lon": -123.02996279886418,
+      "note": ""
+    },
+    {
+      "loop_id": 10,
+      "loop_persistence": 0.1053893534604049,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 16,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.2793467302733,
+      "centroid_lon": -123.11161374315635,
+      "note": ""
+    },
+    {
+      "loop_id": 11,
+      "loop_persistence": 0.0990590518207404,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 11,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.278973140413925,
+      "centroid_lon": -123.08020851350275,
+      "note": ""
+    },
+    {
+      "loop_id": 12,
+      "loop_persistence": 0.0657129044006428,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 4,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.21093549817503,
+      "centroid_lon": -123.12360066884436,
+      "note": ""
+    },
+    {
+      "loop_id": 13,
+      "loop_persistence": 0.0571092234368383,
+      "crimes_inside": 0,
+      "crimes_outside_nearby": 44,
+      "crime_ratio_inside_outside": 0.0,
+      "centroid_lat": 49.283728824742056,
+      "centroid_lon": -123.10957160259508,
+      "note": ""
+    }
+  ]
+}

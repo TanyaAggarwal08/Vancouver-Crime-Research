@@ -1,0 +1,11 @@
+{
+  "eps2": 0.0494553166875542,
+  "eps2_method": "fallback_percentile",
+  "n_boundary": 4416,
+  "n_interior": 3992,
+  "n_total": 8408,
+  "pct_boundary": 52.52140818268316,
+  "mean_sharpness_boundary": 0.13205732077226134,
+  "mean_sharpness_interior": 0.02142134747228813,
+  "n_clusters_above_eps2": 1124
+}

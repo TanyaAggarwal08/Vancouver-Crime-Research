@@ -1,0 +1,15 @@
+{
+  "weight_config": "Age Only",
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.0,
+  "n_adjacent_pairs": 9441,
+  "sharpness_min": 0.0,
+  "sharpness_max": 0.8282078472958643,
+  "sharpness_mean": 0.0806626044744437,
+  "sharpness_median": 0.05552432821567915,
+  "sharpness_p75": 0.11584239910837744,
+  "sharpness_p90": 0.1926750140800763,
+  "sharpness_p95": 0.2443461441961273,
+  "w_max_theoretical": 1.0
+}

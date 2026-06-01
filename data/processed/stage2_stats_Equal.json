@@ -1,0 +1,15 @@
+{
+  "weight_config": "Equal",
+  "alpha": 0.3333333333333333,
+  "beta": 0.3333333333333333,
+  "gamma": 0.3333333333333333,
+  "n_adjacent_pairs": 9441,
+  "sharpness_min": 2.7293944299448742e-05,
+  "sharpness_max": 0.9120501365036179,
+  "sharpness_mean": 0.17330620696885435,
+  "sharpness_median": 0.10288292363106441,
+  "sharpness_p75": 0.24411019863313188,
+  "sharpness_p90": 0.46116671019916805,
+  "sharpness_p95": 0.5840131752154144,
+  "w_max_theoretical": 1.1547005383792515
+}

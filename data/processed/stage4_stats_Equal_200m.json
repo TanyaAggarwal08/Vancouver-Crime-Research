@@ -1,0 +1,13 @@
+{
+  "n_nodes": 4193,
+  "n_edges": 7076,
+  "n_merge_events": 4165,
+  "n_components_final": 28,
+  "persistence_min": 2.7293944299448742e-05,
+  "persistence_max": 0.8196172905876019,
+  "persistence_mean": 0.09959310588709146,
+  "persistence_p75": 0.1294028441532849,
+  "largest_gap_value": 0.02395411129476588,
+  "largest_gap_location": 0.7781773533718336,
+  "second_largest_gap": 0.023089785586182576
+}

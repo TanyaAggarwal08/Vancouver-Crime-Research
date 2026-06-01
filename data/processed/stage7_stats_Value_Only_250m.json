@@ -1,0 +1,11 @@
+{
+  "eps2": 0.03325378305590425,
+  "eps2_method": "gap",
+  "n_boundary": 385,
+  "n_interior": 8023,
+  "n_total": 8408,
+  "pct_boundary": 4.578972407231208,
+  "mean_sharpness_boundary": 0.2001945947374852,
+  "mean_sharpness_interior": 0.002319151548091745,
+  "n_clusters_above_eps2": 98
+}

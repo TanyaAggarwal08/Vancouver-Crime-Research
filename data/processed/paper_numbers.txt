@@ -1,0 +1,10 @@
+weight_config=Equal
+eps1=250.0
+crime_type=Break and Enter
+eps2=0.1111921836330206
+eps2_method=fallback_percentile
+R=1.6332251521054855
+lift_pp=12.190994813633708
+p_value=9.999000099990002e-05
+z_score=12.38894532692532
+n_permutations=10000

@@ -1,0 +1,19 @@
+{
+  "n_blocks": 4275,
+  "n_parcels_total": 1448001,
+  "mean_trim_rate_pct": 15.94,
+  "n_blocks_high_trim": 936,
+  "v_global_min": 2.0,
+  "v_global_max": 261744774.93,
+  "a_global_min": 0.0,
+  "a_global_max": 209.56,
+  "n_zoning_categories": 6,
+  "zoning_categories": [
+    "commercial",
+    "industrial",
+    "institutional",
+    "mixed",
+    "other",
+    "residential"
+  ]
+}
