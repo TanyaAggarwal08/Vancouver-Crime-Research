@@ -49,20 +49,6 @@ Data (raw files you must fetch)
 
 - Place these files in `data/raw/` (or `data/`) but DO NOT commit them to Git. The pipeline searches `data/raw/` then `data/` for these filenames.
 
-Running the pipeline (two options)
----------------------------------
-
-- Streamlit dashboard: start the app and click "RUN FULL PIPELINE" in the left-hand controls — the dashboard will run the pipeline stages and save canonical run records in `runs/`.
-
-
-```bash
-# Stage 0 (data preparation)
-python -c "import pipeline.stage0_data_prep as s; s.run()"
-
-# Stage 2 example (requires weight config args)
-python -c "import pipeline.stage2_sharpness as s; s.run(weight_config_name='Equal')"
-```
-
 Pipeline configuration and outputs
 ---------------------------------
 - Configuration constants and file paths are in `pipeline/config.py`. Important directories (relative to project root):
