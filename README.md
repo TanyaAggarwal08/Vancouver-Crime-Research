@@ -44,7 +44,7 @@ Data (raw files you must fetch)
 - Before running the pipeline you must fetch and place the following raw input files (examples of expected filenames) under the project root in `data/raw/`:
   - `segments.csv` — street-network segments (required)
   - `junctions.csv` — street-network junctions (required)
-  - `property-tax-report.csv` or `property_tax.csv` — property tax / parcel file (required)
+  - `property-tax-report.csv`— property tax / parcel file (required)
   - `crimedata_csv_AllNeighbourhoods_2020.csv` or `crime_data.csv` — crime incident records (required)
 
 - Place these files in `data/raw/` (or `data/`) but DO NOT commit them to Git. The pipeline searches `data/raw/` then `data/` for these filenames.
